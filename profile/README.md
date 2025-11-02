@@ -135,6 +135,7 @@ The code is open. The conversation is active. The problem is real.
 <div align="center">
 
 *Built by engineers who've been paged too many times.* 📟
+
 *For engineers who believe there's a better way.* 💪
 
 ### **Brake before the break.** 🧠
